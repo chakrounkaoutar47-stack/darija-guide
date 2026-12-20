@@ -57,6 +57,11 @@ def _secret(name: str) -> str:
         value = tomllib.loads(path.read_text(encoding="utf-8-sig")).get(name, "")
     except Exception:
         value = ""
+    if not value:  # Streamlit Cloud : secrets fournis via st.secrets
+        try:
+            value = st.secrets.get(name, "")
+        except Exception:
+            value = ""
     return value or os.getenv(name, "")
 
 
