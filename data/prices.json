@@ -1,0 +1,33 @@
+{
+  "checked": "20/12/2026",
+  "eur_rate": 10.8,
+  "eur_source": {"name": "Generation Voyage (1 € ≈ 10,8 MAD)", "url": "https://generationvoyage.fr/?p=383458"},
+  "levels": {
+    "petit": {
+      "label": "Petit budget",
+      "lodging": {"label": "Lit en dortoir (auberge de jeunesse)", "min": 110, "max": 270, "unit": "par nuit",
+                  "source": {"name": "Vanupied – auberges Marrakech (10–25 €)", "url": "https://www.vanupied.com/marrakech/hotel-marrakech-pas-cher/auberges-de-jeunesse-marrakech.html"}},
+      "food": {"label": "2 plats du jour dans des restaurants locaux", "min": 100, "max": 160, "unit": "par jour",
+               "source": {"name": "Simbye – budget Maroc 2026 (plat 50–80 MAD)", "url": "https://simbye.com/fr/blogs/blog/how-much-does-trip-to-morocco-cost-2026-budget-breakdown"}},
+      "transport": {"label": "1 course de petit taxi (le reste à pied)", "min": 25, "max": 50, "unit": "par jour",
+                    "source": {"name": "Expat Focus – taxis (25–50 MAD en centre)", "url": "https://www.expatfocus.com/morocco/guide/morocco-taxis-and-ride-hailing-services"}}
+    },
+    "moyen": {
+      "label": "Budget moyen",
+      "lodging": {"label": "Riad simple, chambre double partagée à 2 (500–900 MAD la chambre)", "min": 250, "max": 450, "unit": "par nuit",
+                  "source": {"name": "Le Mag Voyage – budget Maroc", "url": "https://www.lemagvoyage.fr/maroc/budget-voyage-maroc/"}},
+      "food": {"label": "1 plat du jour local + 1 dîner au restaurant", "min": 100, "max": 330, "unit": "par jour",
+               "source": {"name": "Lastminute – budget Marrakech (repas 50–250 MAD)", "url": "https://www.fr.lastminute.com/idees-voyage/culture/marrakech-le-budget-a-prevoir"}},
+      "transport": {"label": "2 courses de petit taxi", "min": 50, "max": 100, "unit": "par jour",
+                    "source": {"name": "Expat Focus – taxis (25–50 MAD en centre)", "url": "https://www.expatfocus.com/morocco/guide/morocco-taxis-and-ride-hailing-services"}}
+    }
+  },
+  "entries": {
+    "mrk-majorelle": {"min": 150, "max": 170, "source": {"name": "TicketLens / Avygeo (150–170 MAD)", "url": "https://www.ticketlens.com/fr/p687565/marrakech/jardin-majorelle"}},
+    "mrk-bahia": {"min": 70, "max": 70, "source": {"name": "Cityzeum (juin 2026)", "url": "https://www.cityzeum.com/le-palais-de-la-bahia-marrakech-10246"}},
+    "mrk-benyoussef": {"min": 50, "max": 50, "source": {"name": "Médersa Ben Youssef (site officiel)", "url": "https://www.medersabenyoussef.ma/en/horaires-et-tarifs"}},
+    "mrk-jemaa": {"min": 0, "max": 0, "note": "place publique, accès libre"},
+    "mrk-souks": {"min": 0, "max": 0, "note": "rues de la médina, accès libre"},
+    "mrk-koutoubia": {"min": 0, "max": 0, "note": "jardins en accès libre (mosquée réservée aux musulmans)"}
+  }
+}

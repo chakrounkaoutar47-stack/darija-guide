@@ -1,0 +1,410 @@
+[
+ {
+  "id": "salam",
+  "fr": "Bonjour",
+  "en": "Hello",
+  "darija": "Salam / Salam 3alikoum",
+  "arabic": "سلام / السلام عليكم",
+  "topic": "base"
+ },
+ {
+  "id": "labas_q",
+  "fr": "Comment ça va ?",
+  "en": "How are you?",
+  "darija": "Labas ? / Kidayr ? (à un homme) / Kidayra ? (à une femme)",
+  "arabic": "لاباس؟ / كيداير؟ / كيدايرة؟",
+  "topic": "base"
+ },
+ {
+  "id": "labas_r",
+  "fr": "Ça va bien, merci",
+  "en": "I'm fine, thanks",
+  "darija": "Labas, l-hamdoulillah",
+  "arabic": "لاباس، الحمد لله",
+  "topic": "base"
+ },
+ {
+  "id": "choukran",
+  "fr": "Merci beaucoup",
+  "en": "Thank you very much",
+  "darija": "Choukran bzzaf",
+  "arabic": "شكرا بزاف",
+  "topic": "base"
+ },
+ {
+  "id": "la_choukran",
+  "fr": "Non merci",
+  "en": "No thank you",
+  "darija": "La, choukran",
+  "arabic": "لا، شكرا",
+  "topic": "base"
+ },
+ {
+  "id": "3afak",
+  "fr": "S'il vous plaît",
+  "en": "Please",
+  "darija": "3afak",
+  "arabic": "عافاك",
+  "topic": "base"
+ },
+ {
+  "id": "wakha",
+  "fr": "D'accord",
+  "en": "Okay",
+  "darija": "Wakha",
+  "arabic": "واخا",
+  "topic": "base"
+ },
+ {
+  "id": "iyeh_la",
+  "fr": "Oui / Non",
+  "en": "Yes / No",
+  "darija": "Iyeh / La",
+  "arabic": "إيه / لا",
+  "topic": "base"
+ },
+ {
+  "id": "bslama",
+  "fr": "Au revoir",
+  "en": "Goodbye",
+  "darija": "Bslama",
+  "arabic": "بسلامة",
+  "topic": "base"
+ },
+ {
+  "id": "smeh",
+  "fr": "Excusez-moi / pardon",
+  "en": "Excuse me / sorry",
+  "darija": "Smeh liya",
+  "arabic": "سمح ليا",
+  "topic": "base"
+ },
+ {
+  "id": "smiti",
+  "fr": "Je m'appelle ...",
+  "en": "My name is ...",
+  "darija": "Smiti ...",
+  "arabic": "سميتي ...",
+  "topic": "base"
+ },
+ {
+  "id": "mezyan",
+  "fr": "C'est bien / très bien",
+  "en": "Good / very good",
+  "darija": "Mezyan / Mezyan bzzaf",
+  "arabic": "مزيان / مزيان بزاف",
+  "topic": "base"
+ },
+ {
+  "id": "machi_mochkil",
+  "fr": "Pas de problème",
+  "en": "No problem",
+  "darija": "Machi mochkil",
+  "arabic": "ماشي مشكل",
+  "topic": "base"
+ },
+ {
+  "id": "safi",
+  "fr": "C'est bon, ça suffit",
+  "en": "That's enough / it's fine",
+  "darija": "Safi",
+  "arabic": "صافي",
+  "topic": "base"
+ },
+ {
+  "id": "mafhemtch",
+  "fr": "Je ne comprends pas",
+  "en": "I don't understand",
+  "darija": "Ma fhemtch",
+  "arabic": "ما فهمتش",
+  "topic": "langue"
+ },
+ {
+  "id": "ma_kanhdrch",
+  "fr": "Je ne parle pas darija",
+  "en": "I don't speak Darija",
+  "darija": "Ma kanhdrch b d-darija",
+  "arabic": "ما كنهضرش بالدارجة",
+  "topic": "langue"
+ },
+ {
+  "id": "kat3ref",
+  "fr": "Vous parlez français / anglais ?",
+  "en": "Do you speak French / English?",
+  "darija": "Kat3ref l-fransawiya / l-ngliziya ?",
+  "arabic": "كتعرف الفرنساوية / النكليزية؟",
+  "topic": "langue"
+ },
+ {
+  "id": "bchwiya",
+  "fr": "Plus lentement, s'il vous plaît",
+  "en": "Slower, please",
+  "darija": "B chwiya 3afak",
+  "arabic": "بشوية عافاك",
+  "topic": "langue"
+ },
+ {
+  "id": "3awed",
+  "fr": "Répétez, s'il vous plaît",
+  "en": "Repeat, please",
+  "darija": "3awed 3afak",
+  "arabic": "عاود عافاك",
+  "topic": "langue"
+ },
+ {
+  "id": "bchhal",
+  "fr": "C'est combien ?",
+  "en": "How much is it?",
+  "darija": "Bchhal hada ? (masc.) / Bchhal hadi ? (fém.)",
+  "arabic": "بشحال هادا؟ / بشحال هادي؟",
+  "topic": "achat"
+ },
+ {
+  "id": "ghali",
+  "fr": "C'est trop cher",
+  "en": "It's too expensive",
+  "darija": "Ghali bzzaf",
+  "arabic": "غالي بزاف",
+  "topic": "achat"
+ },
+ {
+  "id": "n9ess",
+  "fr": "Baissez un peu le prix / faites-moi un prix",
+  "en": "Lower the price a bit / give me a good price",
+  "darija": "N9ess liya chwiya",
+  "arabic": "نقص ليا شوية",
+  "topic": "achat"
+ },
+ {
+  "id": "akhir_taman",
+  "fr": "C'est quoi votre dernier prix ?",
+  "en": "What's your final price?",
+  "darija": "Akhir taman chhal ?",
+  "arabic": "آخر ثمن شحال؟",
+  "topic": "achat"
+ },
+ {
+  "id": "ghir_kanchouf",
+  "fr": "Je regarde seulement",
+  "en": "I'm just looking",
+  "darija": "Ghir kanchouf",
+  "arabic": "غير كنشوف",
+  "topic": "achat"
+ },
+ {
+  "id": "ma_bghitch",
+  "fr": "Je n'en veux pas",
+  "en": "I don't want it",
+  "darija": "Ma bghitch",
+  "arabic": "ما بغيتش",
+  "topic": "achat"
+ },
+ {
+  "id": "sserf",
+  "fr": "Je n'ai pas de monnaie",
+  "en": "I don't have change",
+  "darija": "Ma 3endich s-sserf",
+  "arabic": "ما عنديش الصرف",
+  "topic": "achat"
+ },
+ {
+  "id": "bghit",
+  "fr": "Je voudrais ...",
+  "en": "I would like ...",
+  "darija": "Bghit ...",
+  "arabic": "بغيت ...",
+  "topic": "achat"
+ },
+ {
+  "id": "bghit_nmchi",
+  "fr": "Je veux aller à ...",
+  "en": "I want to go to ...",
+  "darija": "Bghit nmchi l ...",
+  "arabic": "بغيت نمشي ل ...",
+  "topic": "transport"
+ },
+ {
+  "id": "fin_kayn",
+  "fr": "Où est ... ?",
+  "en": "Where is ...?",
+  "darija": "Fin kayn ... ? (masc.) / Fin kayna ... ? (fém.)",
+  "arabic": "فين كاين ...؟ / فين كاينة ...؟",
+  "topic": "transport"
+ },
+ {
+  "id": "bit_lma",
+  "fr": "Où sont les toilettes ?",
+  "en": "Where is the toilet?",
+  "darija": "Fin kayn bit lma ?",
+  "arabic": "فين كاين بيت الما؟",
+  "topic": "transport"
+ },
+ {
+  "id": "compteur",
+  "fr": "Mettez le compteur, s'il vous plaît",
+  "en": "Turn on the meter, please",
+  "darija": "3afak dir l-compteur",
+  "arabic": "عافاك دير الكونتور",
+  "topic": "transport"
+ },
+ {
+  "id": "wqef",
+  "fr": "Arrêtez-vous ici",
+  "en": "Stop here",
+  "darija": "Wqef hna 3afak",
+  "arabic": "وقف هنا عافاك",
+  "topic": "transport"
+ },
+ {
+  "id": "directions",
+  "fr": "À droite / à gauche / tout droit",
+  "en": "Right / left / straight ahead",
+  "darija": "3la limen / 3la liser / nichan",
+  "arabic": "على ليمن / على ليسر / نيشان",
+  "topic": "transport"
+ },
+ {
+  "id": "b3id",
+  "fr": "C'est loin ?",
+  "en": "Is it far?",
+  "darija": "Wach b3id ?",
+  "arabic": "واش بعيد؟",
+  "topic": "transport"
+ },
+ {
+  "id": "tlft",
+  "fr": "Je suis perdu",
+  "en": "I'm lost",
+  "darija": "Tlft",
+  "arabic": "تلفت",
+  "topic": "transport"
+ },
+ {
+  "id": "lhsab",
+  "fr": "L'addition, s'il vous plaît",
+  "en": "The bill, please",
+  "darija": "L-7sab 3afak",
+  "arabic": "الحساب عافاك",
+  "topic": "restaurant"
+ },
+ {
+  "id": "lma",
+  "fr": "De l'eau",
+  "en": "Water",
+  "darija": "Lma",
+  "arabic": "الما",
+  "topic": "restaurant"
+ },
+ {
+  "id": "atay",
+  "fr": "Un thé à la menthe",
+  "en": "A mint tea",
+  "darija": "Wa7ed atay b n3na3",
+  "arabic": "واحد أتاي بالنعناع",
+  "topic": "restaurant"
+ },
+ {
+  "id": "bla_sokkar",
+  "fr": "Sans sucre",
+  "en": "Without sugar",
+  "darija": "Bla sokkar",
+  "arabic": "بلا سكر",
+  "topic": "restaurant"
+ },
+ {
+  "id": "bnin",
+  "fr": "C'est délicieux",
+  "en": "It's delicious",
+  "darija": "Bnin bzzaf",
+  "arabic": "بنين بزاف",
+  "topic": "restaurant"
+ },
+ {
+  "id": "l7em",
+  "fr": "Je ne mange pas de viande",
+  "en": "I don't eat meat",
+  "darija": "Ma kanakoulch l-l7em",
+  "arabic": "ما كناكلش اللحم",
+  "topic": "restaurant"
+ },
+ {
+  "id": "ach_kayn",
+  "fr": "Qu'est-ce qu'il y a à manger ?",
+  "en": "What is there to eat?",
+  "darija": "Ach kayn f l-makla ?",
+  "arabic": "أش كاين فالماكلة؟",
+  "topic": "restaurant"
+ },
+ {
+  "id": "3awnouni",
+  "fr": "Aidez-moi !",
+  "en": "Help me!",
+  "darija": "3awnouni !",
+  "arabic": "عاونوني!",
+  "topic": "urgence"
+ },
+ {
+  "id": "bolis",
+  "fr": "Appelez la police !",
+  "en": "Call the police!",
+  "darija": "3ayto 3la l-bolis !",
+  "arabic": "عيطو على البوليس!",
+  "topic": "urgence"
+ },
+ {
+  "id": "mrid",
+  "fr": "Je suis malade",
+  "en": "I'm sick",
+  "darija": "Ana mrid (homme) / Ana mrida (femme)",
+  "arabic": "أنا مريض / أنا مريضة",
+  "topic": "urgence"
+ },
+ {
+  "id": "sbitar",
+  "fr": "Où est l'hôpital ?",
+  "en": "Where is the hospital?",
+  "darija": "Fin kayn s-sbitar ?",
+  "arabic": "فين كاين السبيطار؟",
+  "topic": "urgence"
+ },
+ {
+  "id": "pharmacie",
+  "fr": "Où est la pharmacie ?",
+  "en": "Where is the pharmacy?",
+  "darija": "Fin kayna chi pharmacie ?",
+  "arabic": "فين كاينة شي فارماصي؟",
+  "topic": "urgence"
+ },
+ {
+  "id": "ser9o",
+  "fr": "On m'a volé mon téléphone",
+  "en": "My phone was stolen",
+  "darija": "Ser9o liya t-tilifoun",
+  "arabic": "سرقو ليا التيليفون",
+  "topic": "urgence"
+ },
+ {
+  "id": "allergie",
+  "fr": "Je suis allergique à ...",
+  "en": "I'm allergic to ...",
+  "darija": "3andi l-7assasiya mn ...",
+  "arabic": "عندي الحساسية من ...",
+  "topic": "urgence"
+ },
+ {
+  "id": "allergie_noix",
+  "fr": "Je suis allergique aux noix",
+  "en": "I'm allergic to nuts",
+  "darija": "3andi l-7assasiya mn l-gerga3",
+  "arabic": "عندي الحساسية من الكركاع",
+  "topic": "restaurant"
+ },
+ {
+  "id": "bla",
+  "fr": "Sans ... (ex : sans piment)",
+  "en": "Without ... (e.g. no chili)",
+  "darija": "Bla ... (bla felfla 7arra)",
+  "arabic": "بلا ... (بلا فلفلة حارة)",
+  "topic": "restaurant"
+ }
+]

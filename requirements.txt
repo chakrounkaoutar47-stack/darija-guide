@@ -1,0 +1,4 @@
+streamlit>=1.43
+langgraph
+huggingface_hub>=0.28
+requests

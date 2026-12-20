@@ -1,0 +1,6 @@
+# Secrets : ne JAMAIS publier la clé API
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
+.venv/
