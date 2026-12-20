@@ -2,7 +2,51 @@
 
 Flow : **question (texte / voix / photo) → agent LangGraph → bon module → réponse mise en forme**
 
-## Lancer
+🌐 **App en ligne : https://darija-guide.streamlit.app** (mise à jour automatique à chaque push sur `main`)
+
+## 👥 Travailler sur le projet (équipe)
+
+### 1. Installation (une seule fois)
+1. Installer **Python 3.11+** (python.org) et **Git** (git-scm.com).
+2. Accepter l'invitation GitHub reçue par e-mail (accès en écriture au dépôt).
+3. Récupérer le code :
+   ```
+   git clone https://github.com/chakrounkaoutar47-stack/darija-guide.git
+   cd darija-guide
+   py -m pip install -r requirements.txt
+   ```
+4. Créer **sa propre clé Groq gratuite** : https://console.groq.com/keys
+   puis créer le fichier `.streamlit/secrets.toml` avec :
+   ```
+   GROQ_API_KEY = "gsk_votre_cle"
+   ```
+   ⚠️ Ce fichier est ignoré par Git : **ne jamais publier de clé** dans le code.
+5. Lancer l'app en local :
+   ```
+   py -m streamlit run app.py
+   ```
+
+### 2. Faire une modification
+```
+git pull                                  # récupérer le travail des autres AVANT de commencer
+git checkout -b ma-modif                  # créer une branche pour sa modification
+# ... modifier, tester en local avec streamlit run ...
+git add -A
+git commit -m "Ce que j'ai changé"
+git push -u origin ma-modif               # puis ouvrir une Pull Request sur GitHub
+```
+Une fois la Pull Request relue et fusionnée dans `main`, **l'app en ligne se met à jour toute seule**.
+
+### 3. Qui touche à quoi (pour éviter les conflits)
+| Fichier | Contenu | Facile à modifier ? |
+|---|---|---|
+| `data/darija_phrases.json` | lexique Darija (faire valider par un natif) | ✅ oui, sans coder |
+| `data/knowledge.json` | lieux, transport, urgences, culture (avec source) | ✅ oui, sans coder |
+| `data/prices.json` | prix relevés sur le web (source + date) | ✅ oui, sans coder |
+| `app.py` | interface Streamlit | 🟡 Python |
+| `core/agent.py` | agent LangGraph (routeur + modules) | 🔴 cœur du projet |
+
+## Lancer (seul)
 ```
 py -m pip install -r requirements.txt
 py -m streamlit run app.py
