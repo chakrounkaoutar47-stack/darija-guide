@@ -184,7 +184,7 @@ def build_agent(models, kb: KnowledgeBase, pb: PhraseBook):
         )
         raw = models.see(state["image"], state.get("image_mime") or "image/jpeg", prompt)
         try:
-            data = json.loads(re.search(r"\{.*\}", raw, re.S).group(0))
+            data = json.loads(re.search(r"\{.*\}", raw, re.S).group(0), strict=False)
             visible_prices = data.get("prix_visibles", "")
             data = _clean_obj({k: v for k, v in data.items() if k != "prix_visibles"})
             data["prix_visibles"] = visible_prices  # prix lus sur l'image : on les garde tels quels

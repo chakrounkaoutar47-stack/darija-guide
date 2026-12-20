@@ -121,7 +121,7 @@ class Models:
         match = re.search(r"\{.*\}", raw, re.S)
         if not match:
             raise ValueError(f"Réponse non JSON : {raw[:200]}")
-        return json.loads(match.group(0))
+        return json.loads(match.group(0), strict=False)  # tolère les retours à la ligne bruts du LLM
 
     # ---------- vision ----------
     def see(self, image_bytes: bytes, mime: str, prompt: str) -> str:
