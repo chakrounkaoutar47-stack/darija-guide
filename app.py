@@ -101,8 +101,30 @@ def get_agent(provider, token, llm, vision, stt):
 
 
 # ======================= rendus =======================
+DODA_URL = "https://github.com/darija-open-dataset/dataset"
+DODA_CREDIT = f"Source des phrases : [DODa – Darija Open Dataset]({DODA_URL}) (licence CC BY-NC 4.0)"
+
+
+def _status(p: dict) -> str:
+    return (p.get("source") or {}).get("status", "a_valider")
+
+
+def phrase_badge(p: dict):
+    """Indique d'où vient la phrase : DODa, construite avec DODa, ou à valider."""
+    status, refs = _status(p), (p.get("source") or {}).get("refs", [])
+    if status == "doda":
+        st.markdown(":green[**📚 Phrase trouvée dans DODa**]")
+    elif status == "doda_mots":
+        st.markdown(":blue[**🧩 Construite avec des mots de DODa** — à faire relire]")
+    else:
+        st.markdown(":orange[**⚠️ Pas trouvée dans DODa** — à faire valider par un locuteur natif]")
+    if refs:
+        st.caption("Dans DODa : " + " · ".join(f"« {r['darija']} » = {r['anglais']}" for r in refs))
+
+
 def phrase_card(p: dict, lang: str = "fr"):
     with st.container(border=True):
+        phrase_badge(p)
         st.markdown(f"<div class='dz-latin'>{p['darija']}</div>", unsafe_allow_html=True)
         st.markdown(f"<div class='dz-arabic'>{p['arabic']}</div>", unsafe_allow_html=True)
         st.markdown(f"<div class='dz-mean'>{p['en'] if lang == 'en' else p['fr']}</div>", unsafe_allow_html=True)
@@ -110,11 +132,14 @@ def phrase_card(p: dict, lang: str = "fr"):
 
 def phrase_rows(phrases: list):
     rows = "".join(
-        f"<div class='dz-row'><span class='b'>{p['darija']}</span><span class='m'>{p['fr']}</span>"
+        f"<div class='dz-row'><span class='b'>{p['darija']}{' ⚠️' if _status(p) == 'a_valider' else ''}</span>"
+        f"<span class='m'>{p['fr']}</span>"
         f"<bdi class='ar' dir='rtl'>{p['arabic']}</bdi></div>"
         for p in phrases if p
     )
     st.markdown(rows, unsafe_allow_html=True)
+    st.caption(DODA_CREDIT + (" · ⚠️ = pas trouvée dans DODa, à valider"
+                              if any(p and _status(p) == "a_valider" for p in phrases) else ""))
 
 
 def sources(docs: list):
@@ -128,7 +153,6 @@ def render_translate(pl: dict):
     if pl.get("direction") == "depuis_darija" and pl.get("meaning"):
         st.markdown(f"**Sens :** {pl['meaning']}")
     if pl.get("phrases"):
-        st.markdown(":green[**✅ Phrase vérifiée** (lexique Darija)]")
         for p in pl["phrases"]:
             phrase_card(p, pl.get("lang", "fr"))
     if pl.get("proposal"):
@@ -140,7 +164,12 @@ def render_translate(pl: dict):
             st.markdown(f"<div class='dz-mean'>{pr.get('sens', '')}</div>", unsafe_allow_html=True)
     if not pl.get("phrases") and not pl.get("proposal") and not pl.get("meaning"):
         st.info("Je n'ai pas trouvé de traduction fiable pour cette phrase.")
-    st.caption("Lecture de l'arabizi : 3 = ع · 7 = ح · 9 = ق · gh = غ · kh = خ")
+    if pl.get("phrases"):
+        st.caption(DODA_CREDIT)
+    legend = " · ".join(f"{lat} = <bdi dir='rtl'>{ar}</bdi>" for lat, ar in
+                         [("3", "ع"), ("7", "ح"), ("9", "ق"), ("5 / kh", "خ"), ("gh", "غ"), ("S", "ص"), ("T", "ط")])
+    st.markdown(f"<div style='font-size:0.85rem;opacity:0.7'>Lecture de l'arabizi : {legend}</div>",
+                unsafe_allow_html=True)
 
 
 def render_vision(pl: dict):

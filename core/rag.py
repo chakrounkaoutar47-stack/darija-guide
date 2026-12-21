@@ -1,4 +1,4 @@
-"""Mini-RAG : base de connaissances sourcée + lexique Darija vérifié.
+"""Mini-RAG : base de connaissances sourcée + lexique Darija tiré de DODa.
 
 Version démo : recherche par mots-clés (fichiers JSON).
 Version finale : LlamaIndex + Qdrant avec embeddings (même interface `search`).
@@ -53,7 +53,7 @@ class KnowledgeBase:
 
 
 class PhraseBook:
-    """Lexique de phrases Darija vérifiées. Le LLM choisit des phrases ici au lieu d'inventer sa traduction."""
+    """Lexique de phrases Darija tirées de DODa (chaque phrase garde sa ligne source). Le LLM choisit des phrases ici au lieu d'inventer sa traduction."""
 
     def __init__(self, path: Path = DATA / "darija_phrases.json"):
         self.phrases = json.loads(path.read_text(encoding="utf-8"))

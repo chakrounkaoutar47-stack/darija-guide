@@ -57,7 +57,7 @@ Dans la barre latérale : choisir **Groq (gratuit)** et coller une clé de https
 ## Modules
 | Module | Ce que fait la démo | Version finale prévue |
 |---|---|---|
-| 🗣️ Traduction | Le LLM **choisit** des phrases dans un lexique Darija vérifié (`data/darija_phrases.json`). S'il doit inventer, la réponse est marquée « à vérifier ». | LLM fine-tuné LoRA sur un corpus Darija |
+| 🗣️ Traduction | Le LLM **choisit** des phrases dans un lexique Darija tiré de **DODa** (`data/darija_phrases.json`, chaque phrase cite sa ligne DODa). S'il doit inventer, la réponse est marquée « à vérifier ». | LLM fine-tuné LoRA sur un corpus Darija |
 | 📷 Caméra | Vision (Llama-4 / Qwen-VL) : lit et traduit menus, panneaux, reconnaît des monuments | Qwen-VL |
 | 📚 Infos pratiques | RAG sur une base sourcée (`data/knowledge.json`), sources affichées | LlamaIndex + Qdrant |
 | 🌦️ Météo | Open-Meteo en temps réel | idem |
@@ -71,6 +71,14 @@ Dans la barre latérale : choisir **Groq (gratuit)** et coller une clé de https
   (Seuls les prix **écrits sur une photo** sont affichés.)
 - **Sources** affichées sous chaque réponse.
 - **Sorties structurées (JSON)** : le LLM renvoie des données, l'interface fait la mise en forme.
+- **Phrases Darija sourcées** : chaque phrase de `data/darija_phrases.json` a un champ `source` :
+  - `doda` (46 phrases) : la phrase est dans DODa, la ligne exacte est citée ;
+  - `doda_mots` (2) : construite avec des mots ou un extrait de DODa, à faire relire ;
+  - `a_valider` (3) : pas trouvée dans DODa (*n9ess*, *akhir taman*, *l-7sab*), à valider par un locuteur natif.
+
+## Crédits
+Phrases Darija : **DODa – Darija Open Dataset**, https://github.com/darija-open-dataset/dataset,
+licence [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (usage non commercial, avec attribution).
 
 ## Structure
 ```

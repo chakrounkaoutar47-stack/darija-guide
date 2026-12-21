@@ -3,7 +3,7 @@
     question ──► router ──► translate | vision | info | weather | planner | sos | general ──► END
 
 Principes de fiabilité :
-- Traduction : le LLM CHOISIT des phrases dans un lexique Darija vérifié (il n'invente pas).
+- Traduction : le LLM CHOISIT des phrases dans un lexique Darija tiré de DODa (Darija Open Dataset) ; il n'invente pas.
   S'il doit inventer, la réponse est marquée « à vérifier ».
 - Prix : aucun prix n'est inventé. Les prix écrits par le LLM sont retirés automatiquement ;
   l'utilisateur est renvoyé vers les sites officiels (sources affichées).
@@ -137,7 +137,7 @@ def build_agent(models, kb: KnowledgeBase, pb: PhraseBook):
         q = state["question"]
         try:
             data = ask_json(
-                "Tu es un interprète Darija MAROCAINE. Voici un LEXIQUE de phrases Darija vérifiées "
+                "Tu es un interprète Darija MAROCAINE. Voici un LEXIQUE de phrases Darija sourcées (DODa) "
                 "(format : id | français | anglais | darija) :\n" + pb.catalog() + "\n\n"
                 "Pour la demande de l'utilisateur, réponds en JSON :\n"
                 '{"langue": "fr" ou "en" (langue de l\'utilisateur),\n'

@@ -3,41 +3,102 @@
   "id": "salam",
   "fr": "Bonjour",
   "en": "Hello",
-  "darija": "Salam / Salam 3alikoum",
-  "arabic": "سلام / السلام عليكم",
-  "topic": "base"
+  "darija": "Salam",
+  "arabic": "سلام",
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/utils.csv",
+     "darija": "salam",
+     "anglais": "Hi",
+     "arabe": "سلام"
+    }
+   ]
+  }
  },
  {
   "id": "labas_q",
   "fr": "Comment ça va ?",
   "en": "How are you?",
-  "darija": "Labas ? / Kidayr ? (à un homme) / Kidayra ? (à une femme)",
-  "arabic": "لاباس؟ / كيداير؟ / كيدايرة؟",
-  "topic": "base"
+  "darija": "Kidayr ? (à un homme) / Kif dayr ?",
+  "arabic": "كيداير؟ / كيف داير؟",
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "kidayr?",
+     "anglais": "How are you?",
+     "arabe": "كيداير?"
+    },
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "Kif dayr?",
+     "anglais": "How are you?",
+     "arabe": "كيف داير؟"
+    }
+   ]
+  }
  },
  {
   "id": "labas_r",
   "fr": "Ça va bien, merci",
   "en": "I'm fine, thanks",
-  "darija": "Labas, l-hamdoulillah",
-  "arabic": "لاباس، الحمد لله",
-  "topic": "base"
+  "darija": "Labas, lhamdo lilah",
+  "arabic": "لاباس الحمد لله",
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "labas lhamdo lilah",
+     "anglais": "I'm fine thank you",
+     "arabe": "لاباس الحمد لله"
+    }
+   ]
+  }
  },
  {
   "id": "choukran",
   "fr": "Merci beaucoup",
   "en": "Thank you very much",
-  "darija": "Choukran bzzaf",
+  "darija": "Chokran bzaf",
   "arabic": "شكرا بزاف",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "chokran bzaf!",
+     "anglais": "Thank you very much!",
+     "arabe": "شكران بزاف!"
+    }
+   ]
+  }
  },
  {
   "id": "la_choukran",
   "fr": "Non merci",
   "en": "No thank you",
-  "darija": "La, choukran",
+  "darija": "La, chokran",
   "arabic": "لا، شكرا",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "la, chokran",
+     "anglais": "no, thank you",
+     "arabe": "لا, شكرا"
+    }
+   ]
+  }
  },
  {
   "id": "3afak",
@@ -45,7 +106,18 @@
   "en": "Please",
   "darija": "3afak",
   "arabic": "عافاك",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "3afak",
+     "anglais": "please",
+     "arabe": "عافاك"
+    }
+   ]
+  }
  },
  {
   "id": "wakha",
@@ -53,31 +125,87 @@
   "en": "Okay",
   "darija": "Wakha",
   "arabic": "واخا",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "wakha",
+     "anglais": "OK.",
+     "arabe": "واخا"
+    }
+   ]
+  }
  },
  {
   "id": "iyeh_la",
   "fr": "Oui / Non",
   "en": "Yes / No",
-  "darija": "Iyeh / La",
-  "arabic": "إيه / لا",
-  "topic": "base"
+  "darija": "Ah / La",
+  "arabic": "آه / لا",
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "ah",
+     "anglais": "Yes",
+     "arabe": "آه"
+    },
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "la",
+     "anglais": "No.",
+     "arabe": "لا"
+    }
+   ]
+  }
  },
  {
   "id": "bslama",
   "fr": "Au revoir",
   "en": "Goodbye",
   "darija": "Bslama",
-  "arabic": "بسلامة",
-  "topic": "base"
+  "arabic": "بالسلامة",
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "bslama",
+     "anglais": "goodbye",
+     "arabe": "بالسلامة"
+    }
+   ]
+  }
  },
  {
   "id": "smeh",
   "fr": "Excusez-moi / pardon",
   "en": "Excuse me / sorry",
-  "darija": "Smeh liya",
+  "darija": "Sm7 lia",
   "arabic": "سمح ليا",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "sm7 lia",
+     "anglais": "sorry",
+     "arabe": "سمح ليا"
+    },
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "sm7 lia.",
+     "anglais": "Excuse me.",
+     "arabe": "سمح ليا."
+    }
+   ]
+  }
  },
  {
   "id": "smiti",
@@ -85,15 +213,37 @@
   "en": "My name is ...",
   "darija": "Smiti ...",
   "arabic": "سميتي ...",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "smiti Laarbi",
+     "anglais": "My name is Laarbi",
+     "arabe": "سميتي العربي"
+    }
+   ]
+  }
  },
  {
   "id": "mezyan",
-  "fr": "C'est bien / très bien",
-  "en": "Good / very good",
-  "darija": "Mezyan / Mezyan bzzaf",
-  "arabic": "مزيان / مزيان بزاف",
-  "topic": "base"
+  "fr": "C'est bien / bon",
+  "en": "Good / all right",
+  "darija": "Mzyan",
+  "arabic": "مزيان",
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "mzyan.",
+     "anglais": "Good.",
+     "arabe": "مزيان."
+    }
+   ]
+  }
  },
  {
   "id": "machi_mochkil",
@@ -101,71 +251,182 @@
   "en": "No problem",
   "darija": "Machi mochkil",
   "arabic": "ماشي مشكل",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "machi mochkil!",
+     "anglais": "No problem!",
+     "arabe": "ماشي مشكل!"
+    }
+   ]
+  }
  },
  {
   "id": "safi",
-  "fr": "C'est bon, ça suffit",
-  "en": "That's enough / it's fine",
+  "fr": "C'est bon / c'est tout",
+  "en": "Alright / that's it",
   "darija": "Safi",
   "arabic": "صافي",
-  "topic": "base"
+  "topic": "base",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/utils.csv",
+     "darija": "Safi",
+     "anglais": "alright",
+     "arabe": "صافي"
+    },
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "safi",
+     "anglais": "that's it",
+     "arabe": "أسفي"
+    }
+   ]
+  }
  },
  {
   "id": "mafhemtch",
   "fr": "Je ne comprends pas",
   "en": "I don't understand",
-  "darija": "Ma fhemtch",
-  "arabic": "ما فهمتش",
-  "topic": "langue"
+  "darija": "Mafhmtch",
+  "arabic": "مافهمتش",
+  "topic": "langue",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "mafhmtch",
+     "anglais": "I don't understand",
+     "arabe": "مافهمتش"
+    }
+   ]
+  }
  },
  {
   "id": "ma_kanhdrch",
-  "fr": "Je ne parle pas darija",
-  "en": "I don't speak Darija",
-  "darija": "Ma kanhdrch b d-darija",
-  "arabic": "ما كنهضرش بالدارجة",
-  "topic": "langue"
+  "fr": "Je ne parle pas arabe",
+  "en": "I don't speak Arabic",
+  "darija": "Makanhdrch bl3arbiyya",
+  "arabic": "ماكانهضرش بالعربية",
+  "topic": "langue",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "makan8Derch bl3arbiyya",
+     "anglais": "I don't speak Arabic",
+     "arabe": "ماكانهضرش بالعربية"
+    }
+   ]
+  }
  },
  {
   "id": "kat3ref",
-  "fr": "Vous parlez français / anglais ?",
-  "en": "Do you speak French / English?",
-  "darija": "Kat3ref l-fransawiya / l-ngliziya ?",
-  "arabic": "كتعرف الفرنساوية / النكليزية؟",
-  "topic": "langue"
+  "fr": "Vous parlez anglais ?",
+  "en": "Do you speak English?",
+  "darija": "Wach katklm blongli ?",
+  "arabic": "واش كتكلم بلونجلي؟",
+  "topic": "langue",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "wach katklm blongli",
+     "anglais": "do you speak english",
+     "arabe": "واش كتكلم بلونجلي"
+    }
+   ]
+  }
  },
  {
   "id": "bchwiya",
   "fr": "Plus lentement, s'il vous plaît",
   "en": "Slower, please",
-  "darija": "B chwiya 3afak",
-  "arabic": "بشوية عافاك",
-  "topic": "langue"
+  "darija": "Bchwiya 3afak",
+  "arabic": "بشوية عفاك",
+  "topic": "langue",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "bchwiya 3afak",
+     "anglais": "slowly please",
+     "arabe": "بشوية عفاك"
+    }
+   ]
+  }
  },
  {
   "id": "3awed",
   "fr": "Répétez, s'il vous plaît",
   "en": "Repeat, please",
-  "darija": "3awed 3afak",
-  "arabic": "عاود عافاك",
-  "topic": "langue"
+  "darija": "3awd 3afak",
+  "arabic": "عاود عفاك",
+  "topic": "langue",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "3awd 3afak",
+     "anglais": "Repeat please",
+     "arabe": "عاود عفاك"
+    }
+   ]
+  }
  },
  {
   "id": "bchhal",
   "fr": "C'est combien ?",
-  "en": "How much is it?",
-  "darija": "Bchhal hada ? (masc.) / Bchhal hadi ? (fém.)",
-  "arabic": "بشحال هادا؟ / بشحال هادي؟",
-  "topic": "achat"
+  "en": "How much is this?",
+  "darija": "Bch7al hadchi ?",
+  "arabic": "بشحال هادشي؟",
+  "topic": "achat",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "bch7al hadchi?",
+     "anglais": "how much is this?",
+     "arabe": "بشحال هادشي؟"
+    },
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "ch7al hada?",
+     "anglais": "How much is this?",
+     "arabe": "شحال هادا؟"
+    }
+   ]
+  }
  },
  {
   "id": "ghali",
   "fr": "C'est trop cher",
   "en": "It's too expensive",
   "darija": "Ghali bzzaf",
-  "arabic": "غالي بزاف",
-  "topic": "achat"
+  "arabic": "غالي بزّاف",
+  "topic": "achat",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "ghali bzzaf",
+     "anglais": "too expensive",
+     "arabe": "غالي بزّاف"
+    }
+   ]
+  }
  },
  {
   "id": "n9ess",
@@ -173,7 +434,11 @@
   "en": "Lower the price a bit / give me a good price",
   "darija": "N9ess liya chwiya",
   "arabic": "نقص ليا شوية",
-  "topic": "achat"
+  "topic": "achat",
+  "source": {
+   "status": "a_valider",
+   "refs": []
+  }
  },
  {
   "id": "akhir_taman",
@@ -181,31 +446,68 @@
   "en": "What's your final price?",
   "darija": "Akhir taman chhal ?",
   "arabic": "آخر ثمن شحال؟",
-  "topic": "achat"
+  "topic": "achat",
+  "source": {
+   "status": "a_valider",
+   "refs": []
+  }
  },
  {
   "id": "ghir_kanchouf",
-  "fr": "Je regarde seulement",
-  "en": "I'm just looking",
-  "darija": "Ghir kanchouf",
-  "arabic": "غير كنشوف",
-  "topic": "achat"
+  "fr": "Non, je regarde seulement, je n'achète rien",
+  "en": "I'm just looking, I won't buy anything",
+  "darija": "La, ghir kanchouf, ma5anchri walo",
+  "arabic": "لا، غير كانشوف، ماخانشري والو",
+  "topic": "achat",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "la ra ghir kanchouf ma5anchri walo",
+     "anglais": "i will just see i wont buy",
+     "arabe": "لا را غير كانشوف ماخانشري والو"
+    }
+   ]
+  }
  },
  {
   "id": "ma_bghitch",
   "fr": "Je n'en veux pas",
   "en": "I don't want it",
-  "darija": "Ma bghitch",
-  "arabic": "ما بغيتش",
-  "topic": "achat"
+  "darija": "Mabghitouch",
+  "arabic": "مابغيتوش",
+  "topic": "achat",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "mabghitouch",
+     "anglais": "I don't want it",
+     "arabe": "مابغيتوش"
+    }
+   ]
+  }
  },
  {
   "id": "sserf",
-  "fr": "Je n'ai pas de monnaie",
-  "en": "I don't have change",
-  "darija": "Ma 3endich s-sserf",
-  "arabic": "ما عنديش الصرف",
-  "topic": "achat"
+  "fr": "Vous avez de la monnaie ?",
+  "en": "Do you have change?",
+  "darija": "Wach 3ndk SSrf ?",
+  "arabic": "واش عندك الصرف؟",
+  "topic": "achat",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "wach 3ndk SSrf?",
+     "anglais": "Do you have change?",
+     "arabe": "واش عندك الصرف؟"
+    }
+   ]
+  }
  },
  {
   "id": "bghit",
@@ -213,7 +515,18 @@
   "en": "I would like ...",
   "darija": "Bghit ...",
   "arabic": "بغيت ...",
-  "topic": "achat"
+  "topic": "achat",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "bguit",
+     "anglais": "I want",
+     "arabe": "بغيت"
+    }
+   ]
+  }
  },
  {
   "id": "bghit_nmchi",
@@ -221,47 +534,125 @@
   "en": "I want to go to ...",
   "darija": "Bghit nmchi l ...",
   "arabic": "بغيت نمشي ل ...",
-  "topic": "transport"
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "bghit nmchi l",
+     "anglais": "i want to go to",
+     "arabe": "بغيت نمشي ل"
+    }
+   ]
+  }
  },
  {
   "id": "fin_kayn",
   "fr": "Où est ... ?",
   "en": "Where is ...?",
-  "darija": "Fin kayn ... ? (masc.) / Fin kayna ... ? (fém.)",
-  "arabic": "فين كاين ...؟ / فين كاينة ...؟",
-  "topic": "transport"
+  "darija": "Fin kayn ... ?",
+  "arabic": "فين كاين ...؟",
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "fin kayn lfarmasyan?",
+     "anglais": "where is the pharmacy?",
+     "arabe": "فين كاين الفارماسيان؟"
+    }
+   ]
+  }
  },
  {
   "id": "bit_lma",
   "fr": "Où sont les toilettes ?",
   "en": "Where is the toilet?",
-  "darija": "Fin kayn bit lma ?",
-  "arabic": "فين كاين بيت الما؟",
-  "topic": "transport"
+  "darija": "Fin bit lma ?",
+  "arabic": "فين بيت الما؟",
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "fin bit lma?",
+     "anglais": "Where is the toilet?",
+     "arabe": "فين بيت الما؟"
+    }
+   ]
+  }
  },
  {
   "id": "compteur",
   "fr": "Mettez le compteur, s'il vous plaît",
   "en": "Turn on the meter, please",
-  "darija": "3afak dir l-compteur",
-  "arabic": "عافاك دير الكونتور",
-  "topic": "transport"
+  "darija": "Khddem l contour, 3afak",
+  "arabic": "خدّم ل كونتور، عافاك",
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "khddem l contour, 3afak.",
+     "anglais": "Turn on the meter, please.",
+     "arabe": "خدّم ل كونتور, عافاك."
+    }
+   ]
+  }
  },
  {
   "id": "wqef",
   "fr": "Arrêtez-vous ici",
   "en": "Stop here",
-  "darija": "Wqef hna 3afak",
-  "arabic": "وقف هنا عافاك",
-  "topic": "transport"
+  "darija": "W9ef hna 3afak",
+  "arabic": "وقف هنا عفاك",
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "w9ef hna 3afak",
+     "anglais": "stop here, please",
+     "arabe": "وقف هنا عفاك"
+    }
+   ]
+  }
  },
  {
   "id": "directions",
-  "fr": "À droite / à gauche / tout droit",
+  "fr": "Droite / gauche / tout droit",
   "en": "Right / left / straight ahead",
-  "darija": "3la limen / 3la liser / nichan",
-  "arabic": "على ليمن / على ليسر / نيشان",
-  "topic": "transport"
+  "darija": "Limn / Lisr / Nichan",
+  "arabic": "ليمن / ليسر / نيشان",
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "limn",
+     "anglais": "right",
+     "arabe": "ليمن"
+    },
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "lisr",
+     "anglais": "left",
+     "arabe": "ليسر"
+    },
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "nichan",
+     "anglais": "directly",
+     "arabe": "نيشان"
+    }
+   ]
+  }
  },
  {
   "id": "b3id",
@@ -269,15 +660,37 @@
   "en": "Is it far?",
   "darija": "Wach b3id ?",
   "arabic": "واش بعيد؟",
-  "topic": "transport"
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "wach b3id?",
+     "anglais": "is it far?",
+     "arabe": "واش بعيد?"
+    }
+   ]
+  }
  },
  {
   "id": "tlft",
   "fr": "Je suis perdu",
   "en": "I'm lost",
-  "darija": "Tlft",
-  "arabic": "تلفت",
-  "topic": "transport"
+  "darija": "Twadart",
+  "arabic": "توضرت",
+  "topic": "transport",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "twadart",
+     "anglais": "i'm lost",
+     "arabe": "توضرت"
+    }
+   ]
+  }
  },
  {
   "id": "lhsab",
@@ -285,71 +698,169 @@
   "en": "The bill, please",
   "darija": "L-7sab 3afak",
   "arabic": "الحساب عافاك",
-  "topic": "restaurant"
+  "topic": "restaurant",
+  "source": {
+   "status": "a_valider",
+   "refs": []
+  }
  },
  {
   "id": "lma",
   "fr": "De l'eau",
   "en": "Water",
   "darija": "Lma",
-  "arabic": "الما",
-  "topic": "restaurant"
+  "arabic": "ماء",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "lma",
+     "anglais": "water",
+     "arabe": "ماء"
+    }
+   ]
+  }
  },
  {
   "id": "atay",
   "fr": "Un thé à la menthe",
-  "en": "A mint tea",
-  "darija": "Wa7ed atay b n3na3",
-  "arabic": "واحد أتاي بالنعناع",
-  "topic": "restaurant"
+  "en": "Mint tea",
+  "darija": "Atay b n3na3",
+  "arabic": "أتاي بنعناع",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda_mots",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "wach 3mmrk chrbti atay b n3na3 f mirikan?",
+     "anglais": "Have you ever drunk mint tea in America?",
+     "arabe": "واش عمرك شربتي أتاي بنعناع ف أمريكا؟"
+    }
+   ]
+  }
  },
  {
   "id": "bla_sokkar",
-  "fr": "Sans sucre",
-  "en": "Without sugar",
-  "darija": "Bla sokkar",
-  "arabic": "بلا سكر",
-  "topic": "restaurant"
+  "fr": "Je voudrais un thé sans sucre",
+  "en": "I want tea with no sugar",
+  "darija": "Bghit atay bla sokar",
+  "arabic": "بغيت أتاي بلا سكر",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "bghit atay bla sokar",
+     "anglais": "i want tea with no sugar",
+     "arabe": "بغيت أتاي بلا سكر"
+    }
+   ]
+  }
  },
  {
   "id": "bnin",
   "fr": "C'est délicieux",
-  "en": "It's delicious",
-  "darija": "Bnin bzzaf",
-  "arabic": "بنين بزاف",
-  "topic": "restaurant"
+  "en": "Delicious",
+  "darija": "Bnin",
+  "arabic": "بنين",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "bnin",
+     "anglais": "delicious",
+     "arabe": "بنين"
+    }
+   ]
+  }
  },
  {
   "id": "l7em",
   "fr": "Je ne mange pas de viande",
   "en": "I don't eat meat",
-  "darija": "Ma kanakoulch l-l7em",
-  "arabic": "ما كناكلش اللحم",
-  "topic": "restaurant"
+  "darija": "Makanakolch ll7em",
+  "arabic": "ماكاناكلش للحم",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "makanakolch ll7em",
+     "anglais": "I don't eat meat",
+     "arabe": "ماكاناكلش للحم"
+    }
+   ]
+  }
  },
  {
   "id": "ach_kayn",
-  "fr": "Qu'est-ce qu'il y a à manger ?",
-  "en": "What is there to eat?",
-  "darija": "Ach kayn f l-makla ?",
-  "arabic": "أش كاين فالماكلة؟",
-  "topic": "restaurant"
+  "fr": "Qu'est-ce que vous avez à manger ?",
+  "en": "What do you have to eat?",
+  "darija": "Chno kayn 3ndk f lmakla ?",
+  "arabic": "شنو كاين عندك في الماكلة؟",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "chno kayn 3ndk f lmakla?",
+     "anglais": "What do you have to eat?",
+     "arabe": "شنو كاين عندك في الماكلة؟"
+    }
+   ]
+  }
  },
  {
   "id": "3awnouni",
   "fr": "Aidez-moi !",
   "en": "Help me!",
-  "darija": "3awnouni !",
+  "darija": "3awnoni !",
   "arabic": "عاونوني!",
-  "topic": "urgence"
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "3awnoni",
+     "anglais": "help me",
+     "arabe": "عاونوني"
+    },
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "3ta9!",
+     "anglais": "Help!",
+     "arabe": "عتاق!"
+    }
+   ]
+  }
  },
  {
   "id": "bolis",
   "fr": "Appelez la police !",
   "en": "Call the police!",
-  "darija": "3ayto 3la l-bolis !",
-  "arabic": "عيطو على البوليس!",
-  "topic": "urgence"
+  "darija": "3yet lbolis !",
+  "arabic": "عيط البوليس!",
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "3yet lbolis",
+     "anglais": "call the police",
+     "arabe": "عيط البوليس"
+    }
+   ]
+  }
  },
  {
   "id": "mrid",
@@ -357,54 +868,143 @@
   "en": "I'm sick",
   "darija": "Ana mrid (homme) / Ana mrida (femme)",
   "arabic": "أنا مريض / أنا مريضة",
-  "topic": "urgence"
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "ana mrid",
+     "anglais": "i'm sick",
+     "arabe": "أنا مريض"
+    },
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "ana mrida",
+     "anglais": "i'm sick",
+     "arabe": "أنا مريضة"
+    }
+   ]
+  }
  },
  {
   "id": "sbitar",
   "fr": "Où est l'hôpital ?",
   "en": "Where is the hospital?",
-  "darija": "Fin kayn s-sbitar ?",
-  "arabic": "فين كاين السبيطار؟",
-  "topic": "urgence"
+  "darija": "Fin ja SSbiTar ?",
+  "arabic": "فين جا الصبيطار؟",
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "fin ja SSbiTar?",
+     "anglais": "Where is the hospital?",
+     "arabe": "فين جا الصبيطار؟"
+    }
+   ]
+  }
  },
  {
   "id": "pharmacie",
   "fr": "Où est la pharmacie ?",
   "en": "Where is the pharmacy?",
-  "darija": "Fin kayna chi pharmacie ?",
-  "arabic": "فين كاينة شي فارماصي؟",
-  "topic": "urgence"
+  "darija": "Fin kayn lfarmasyan ?",
+  "arabic": "فين كاين الفارماسيان؟",
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "fin kayn lfarmasyan?",
+     "anglais": "where is the pharmacy?",
+     "arabe": "فين كاين الفارماسيان؟"
+    }
+   ]
+  }
  },
  {
   "id": "ser9o",
   "fr": "On m'a volé mon téléphone",
   "en": "My phone was stolen",
-  "darija": "Ser9o liya t-tilifoun",
-  "arabic": "سرقو ليا التيليفون",
-  "topic": "urgence"
+  "darija": "Telephoni tchfer",
+  "arabic": "تليفوني تشفر",
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "telephoni tchfer",
+     "anglais": "my phone got stolen",
+     "arabe": "تليفوني تشفر"
+    }
+   ]
+  }
  },
  {
   "id": "allergie",
   "fr": "Je suis allergique à ...",
   "en": "I'm allergic to ...",
-  "darija": "3andi l-7assasiya mn ...",
-  "arabic": "عندي الحساسية من ...",
-  "topic": "urgence"
+  "darija": "3endi 7asasiya dial ...",
+  "arabic": "عندي حساسية ديال ...",
+  "topic": "urgence",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "3endi 7asasiya dial lkamoun",
+     "anglais": "i have cumin allergy",
+     "arabe": "عندي حساسية ديال الكمون"
+    }
+   ]
+  }
  },
  {
   "id": "allergie_noix",
   "fr": "Je suis allergique aux noix",
-  "en": "I'm allergic to nuts",
-  "darija": "3andi l-7assasiya mn l-gerga3",
-  "arabic": "عندي الحساسية من الكركاع",
-  "topic": "restaurant"
+  "en": "I'm allergic to walnuts",
+  "darija": "3endi 7asasiya dial lgarga3",
+  "arabic": "عندي حساسية ديال الڭرڭاع",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda_mots",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "3endi 7asasiya dial lkamoun",
+     "anglais": "i have cumin allergy",
+     "arabe": "عندي حساسية ديال الكمون"
+    },
+    {
+     "fichier": "x-tra/shorts.csv",
+     "darija": "garga3",
+     "anglais": "walnuts",
+     "arabe": "ڭرڭاع"
+    }
+   ]
+  }
  },
  {
   "id": "bla",
   "fr": "Sans ... (ex : sans piment)",
   "en": "Without ... (e.g. no chili)",
-  "darija": "Bla ... (bla felfla 7arra)",
-  "arabic": "بلا ... (بلا فلفلة حارة)",
-  "topic": "restaurant"
+  "darija": "Bla ... (ex : bla 7lib)",
+  "arabic": "بلا ... (بلا حليب)",
+  "topic": "restaurant",
+  "source": {
+   "status": "doda",
+   "refs": [
+    {
+     "fichier": "sentences/sentences.csv",
+     "darija": "bla 7lib!",
+     "anglais": "Without milk!",
+     "arabe": "بلا حليب!"
+    }
+   ]
+  }
  }
 ]
