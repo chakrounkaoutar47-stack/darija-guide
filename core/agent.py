@@ -240,9 +240,9 @@ def build_agent(models, kb: KnowledgeBase, pb: PhraseBook):
         place_list = "\n".join(f"- {p['id']} | {p['title']} : {p['text']}" for p in places) or \
                      "(pas de liste vérifiée pour cette ville : cite seulement des lieux très connus)"
         phrase_ids = "\n".join(f"{p['id']} | {p['fr']}" for p in pb.phrases)
-        data = ask_json(
+        system = (
             "Tu es un planificateur de voyage au Maroc. Crée un itinéraire simple et réaliste.\n"
-            f"Ville : {city}. Nombre de jours : {n}.\n\n"
+            f"Ville : {city}. Nombre de jours : {n}. La liste \"jours\" doit contenir EXACTEMENT {n} éléments.\n\n"
             f"Niveau de budget : {'petit budget (privilégie les lieux en accès libre)' if detect_level(q) == 'petit' else 'budget moyen'}.\n\n"
             f"LIEUX VÉRIFIÉS (id | nom : description) — utilise en priorité ceux-ci :\n{place_list}\n\n"
             f"MÉTÉO RÉELLE :\n{meteo}\n\n"
@@ -256,9 +256,13 @@ def build_agent(models, kb: KnowledgeBase, pb: PhraseBook):
             "- lieux = les ids (de la liste LIEUX VÉRIFIÉS) des lieux visités ce jour-là.\n"
             "Réponds UNIQUEMENT en JSON :\n"
             '{"titre": "...", "jours": [{"titre": "thème du jour", "matin": "...", "apres_midi": "...", '
-            '"soir": "...", "phrase_id": "...", "lieux": ["id", "id"]}], "conseils": ["conseil court", "conseil court"]}',
-            q, max_tokens=4000,
+            '"soir": "...", "phrase_id": "...", "lieux": ["id", "id"]}], "conseils": ["conseil court", "conseil court"]}'
         )
+        data = ask_json(system, q, max_tokens=4000)
+        if len(data.get("jours") or []) < n:  # le modèle a oublié des jours : on redemande une fois
+            retry = ask_json(system, f"{q}\n(Important : donne bien {n} jours.)", max_tokens=4000)
+            if len(retry.get("jours") or []) > len(data.get("jours") or []):
+                data = retry
         data = _clean_obj(data)
         days = []
         for i, d in enumerate(data.get("jours", [])[:n]):

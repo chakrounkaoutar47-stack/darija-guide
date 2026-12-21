@@ -90,16 +90,20 @@ class Models:
             self.stt_model = resolve_groq(token, "stt", stt)
 
     # ---------- texte ----------
-    def _complete(self, model, messages, max_tokens, temperature) -> str:
+    def _complete(self, model, messages, max_tokens, temperature, json_mode=False) -> str:
         if self.provider == "Hugging Face":
             out = self.hf.chat_completion(messages=messages, model=model,
                                           max_tokens=max_tokens, temperature=temperature)
             return _clean(out.choices[0].message.content)
+        body = {"model": model, "messages": messages, "max_tokens": max_tokens, "temperature": temperature}
+        if json_mode:
+            # mode JSON de Groq : le serveur garantit un JSON valide
+            body["response_format"] = {"type": "json_object"}
         for attempt in range(4):
             r = requests.post(
                 f"{GROQ_URL}/chat/completions",
                 headers={"Authorization": f"Bearer {self.token}"},
-                json={"model": model, "messages": messages, "max_tokens": max_tokens, "temperature": temperature},
+                json=body,
                 timeout=90,
             )
             if r.status_code != 429:
@@ -109,19 +113,46 @@ class Models:
             time.sleep(min(float(wait.group(1)) + 1 if wait else 8, 30))
         if not r.ok:
             raise RuntimeError(f"Groq {r.status_code} : {r.text[:300]}")
-        return _clean(r.json()["choices"][0]["message"]["content"])
+        content = r.json()["choices"][0]["message"]["content"]
+        if json_mode:
+            # pas de conversion <br> ici : elle casserait le JSON
+            return re.sub(r"<think>.*?</think>", "", content or "", flags=re.S).strip()
+        return _clean(content)
 
     def chat(self, messages, max_tokens=1500, temperature=0.3) -> str:
         return self._complete(self.llm_model, messages, max_tokens, temperature)
 
-    def chat_json(self, messages, max_tokens=2500, temperature=0.1) -> dict:
-        """Demande une réponse JSON au LLM (sortie structurée → affichage propre et contrôlé)."""
-        raw = self.chat(messages, max_tokens=max_tokens, temperature=temperature)
+    @staticmethod
+    def _parse_json(raw: str) -> dict:
         raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M)
         match = re.search(r"\{.*\}", raw, re.S)
         if not match:
             raise ValueError(f"Réponse non JSON : {raw[:200]}")
-        return json.loads(match.group(0), strict=False)  # tolère les retours à la ligne bruts du LLM
+        data = json.loads(match.group(0), strict=False)  # tolère les retours à la ligne bruts du LLM
+
+        def fix(v):  # les <br> éventuels deviennent de vrais retours à la ligne, après le parsing
+            if isinstance(v, str):
+                return re.sub(r"\s*<br\s*/?>\s*", "  \n", v, flags=re.I)
+            if isinstance(v, list):
+                return [fix(x) for x in v]
+            if isinstance(v, dict):
+                return {k: fix(x) for k, x in v.items()}
+            return v
+        return fix(data)
+
+    def chat_json(self, messages, max_tokens=2500, temperature=0.1) -> dict:
+        """Demande une réponse JSON au LLM (sortie structurée → affichage propre et contrôlé).
+        Mode JSON du serveur + jusqu'à 3 essais si la réponse est mal formée."""
+        last_error = None
+        for attempt in range(3):
+            try:
+                raw = self._complete(self.llm_model, messages, max_tokens, temperature, json_mode=True)
+                return self._parse_json(raw)
+            except (ValueError, RuntimeError) as e:  # JSONDecodeError hérite de ValueError
+                last_error = e
+                if isinstance(e, RuntimeError) and "json" not in str(e).lower():
+                    raise  # vraie erreur API (clé, quota…) : inutile de réessayer
+        raise ValueError(f"Le modèle n'a pas renvoyé de JSON valide après 3 essais ({last_error})")
 
     # ---------- vision ----------
     def see(self, image_bytes: bytes, mime: str, prompt: str) -> str:
