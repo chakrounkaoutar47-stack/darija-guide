@@ -11,6 +11,8 @@ Entraînement : DVoice v2 (Darija). Tests, jamais vus pendant l'entraînement :
 import argparse
 import io
 import json
+import subprocess
+import tempfile
 from pathlib import Path
 
 from common import DATA, fetch, hf_parquet, normalize, save_result, setup_mlflow
@@ -35,11 +37,21 @@ def read_parquet(paths, text_col: str, limit: int | None = None) -> list[dict]:
     return rows
 
 
+def as_wav(data: bytes) -> io.BytesIO:
+    """DarijaCS-Prism est en m4a, que soundfile ne lit pas : on convertit avec ffmpeg (présent sur Colab)."""
+    if data[4:8] != b"ftyp":
+        return io.BytesIO(data)
+    with tempfile.TemporaryDirectory() as d:
+        Path(d, "a.m4a").write_bytes(data)
+        subprocess.run(["ffmpeg", "-v", "error", "-i", f"{d}/a.m4a", f"{d}/a.wav"], check=True)
+        return io.BytesIO(Path(d, "a.wav").read_bytes())
+
+
 def decode(data: bytes):
     import numpy as np
     import soundfile as sf
     from scipy.signal import resample_poly
-    audio, sr = sf.read(io.BytesIO(data), dtype="float32", always_2d=True)
+    audio, sr = sf.read(as_wav(data), dtype="float32", always_2d=True)
     audio = audio.mean(axis=1)
     return audio if sr == SR else resample_poly(audio, SR, sr).astype(np.float32)
 
