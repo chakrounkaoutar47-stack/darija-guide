@@ -1,6 +1,8 @@
 """Darija Guide — démo Streamlit : question (texte / voix / photo) → agent LangGraph → réponse."""
 import hashlib
 import os
+import re
+from datetime import datetime
 
 import streamlit as st
 
@@ -34,6 +36,7 @@ MODULE_LABELS = {
     "info": "📚 Infos pratiques",
     "weather": "🌦️ Météo",
     "planner": "🗺️ Itinéraire",
+    "events": "🎭 Événements",
     "sos": "🚨 SOS",
     "general": "💬 Assistant",
 }
@@ -45,6 +48,8 @@ EXAMPLES = [
     "Quel temps fait-il à Chefchaouen ?",
     "Planifie-moi 3 jours à Marrakech avec 1500 DH, petit budget",
     "On m'a volé mon téléphone, que faire ?",
+    "Quels événements en ce moment à Marrakech ?",
+    "Is there a concert in Rabat in January?",
 ]
 
 
@@ -265,6 +270,62 @@ def render_budget(b: dict, city: str):
         st.caption("Sources des prix : " + " · ".join(dict.fromkeys(links)))
 
 
+def _when(iso: str) -> str:
+    d = datetime.fromisoformat(iso)
+    return f"{['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'][d.weekday()]} {d:%d/%m/%Y · %H:%M}"
+
+
+def _plain(text: str) -> str:
+    """Texte venu d'un site externe : on neutralise le Markdown."""
+    return re.sub(r"([\\`*_{}\[\]()#+!|~$:<>])", r"\\\1", text or "")
+
+
+def event_card(e: dict):
+    with st.container(border=True):
+        left, right = st.columns([3, 1])
+        left.markdown(f"**{_plain(e['title'])}**")
+        if e.get("price") is not None:
+            price = "Gratuit" if e["price"] == 0 else f"dès {e['price']:g} MAD"
+            right.markdown(f"<div style='text-align:right'><b>{price}</b></div>", unsafe_allow_html=True)
+        if e.get("postponed"):
+            st.markdown(":orange[**⚠️ Annoncé comme reporté** — vérifiez la date sur le site]")
+        if e["permanent"]:
+            st.markdown(f"🕒 {_plain(e['schedule']) or 'Horaires sur le site'}")
+        else:
+            extra = f" _(+ {len(e['dates']) - 5} dates)_" if len(e["dates"]) > 5 else ""
+            st.markdown("📅 " + " / ".join(_when(d["start"]) for d in e["dates"][:5]) + extra)
+        where = ", ".join(x for x in [e["place"], e["city"]] if x)
+        st.caption(f"📍 {_plain(where)} · {e['category']} · [Voir et réserver]({e['url']})")
+
+
+def render_events(pl: dict):
+    st.markdown(f"#### Événements {pl['period']}" + (f" · {pl['city']}" if pl.get("city") else " · Maroc"))
+    if pl.get("intro"):
+        st.markdown(pl["intro"])
+    if not pl["events"]:
+        st.info("Aucun événement trouvé pour cette recherche sur Guichet.com.")
+        if pl.get("later"):
+            st.markdown("**Les prochains**")
+    shown = pl["events"] or pl.get("later", [])
+    for e in shown[:8]:
+        event_card(e)
+    if len(shown) > 8:
+        with st.expander(f"Voir les {len(shown) - 8} autres événements"):
+            for e in shown[8:]:
+                event_card(e)
+    if pl.get("activities"):
+        with st.expander(f"🎈 {len(pl['activities'])} activités proposées toute l'année"):
+            for e in pl["activities"]:
+                event_card(e)
+    if pl["live"]:
+        st.caption(f"Lu sur le site le {pl['checked']}. Prix et dates à confirmer sur la page officielle.")
+    else:
+        st.warning(f"Le site ne répond pas : liste enregistrée le {pl['checked']}, elle peut avoir changé.")
+    if pl.get("failed"):
+        st.caption("Catégories non lues : " + ", ".join(pl["failed"]))
+    sources([pl])
+
+
 def render_sos(pl: dict):
     st.error("**En cas de danger immédiat, appelez :**")
     cols = st.columns(len(pl["numbers"]))
@@ -281,7 +342,7 @@ def render_sos(pl: dict):
 
 
 RENDERERS = {"translate": render_translate, "vision": render_vision, "info": render_info,
-             "weather": render_weather, "planner": render_planner, "sos": render_sos,
+             "weather": render_weather, "planner": render_planner, "events": render_events, "sos": render_sos,
              "general": lambda pl: st.markdown(pl["answer"])}
 
 

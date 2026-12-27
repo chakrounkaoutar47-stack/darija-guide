@@ -62,6 +62,7 @@ Dans la barre latérale : choisir **Groq (gratuit)** et coller une clé de https
 | 📚 Infos pratiques | RAG sur une base sourcée (`data/knowledge.json`), sources affichées | LlamaIndex + Qdrant |
 | 🌦️ Météo | Open-Meteo en temps réel | idem |
 | 🗺️ Itinéraire | Lieux vérifiés + météo réelle + LLM + **budget estimé** (calculé par le code à partir de `data/prices.json`) | + transport, événements |
+| 🎭 Événements | Concerts, festivals, spectacles lus **en direct sur Guichet.com** (scraping, au plus une fois par heure), filtrés par ville, date et genre | + autres billetteries |
 | 🚨 SOS | Numéros d'urgence vérifiés (19, 15, 177) + phrases d'urgence | + géolocalisation |
 | 🎙️ Voix | Whisper large-v3 | Whisper fine-tuné Darija |
 
@@ -83,11 +84,15 @@ licence [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (usage n
 ## Structure
 ```
 app.py              interface Streamlit (chat + photo + micro), rendus par module
-core/agent.py       graphe LangGraph : router → translate | vision | info | weather | planner | sos | general
+core/agent.py       graphe LangGraph : router → translate | vision | info | weather | planner | events | sos | general
 core/models.py      appels aux modèles open source (Groq ou Hugging Face)
 core/rag.py         base de connaissances + lexique Darija
 core/tools.py       météo Open-Meteo
+core/events.py      événements lus sur Guichet.com (scraping + cache + copie de secours)
 core/budget.py      estimation du budget (prix sourcés)
+finetuning/                 entraînement LoRA + Whisper sur Colab, scores avant / après
+tests/                      py -m unittest discover tests
+data/events_snapshot.json   copie de secours des événements (py -m core.events)
 data/prices.json            prix relevés sur le web (sources + date)
 data/knowledge.json         faits sourcés (lieux, transport, urgences, culture)
 data/darija_phrases.json    lexique Darija (à faire valider par un natif)

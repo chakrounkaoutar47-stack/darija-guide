@@ -4,3 +4,8 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Fine-tuning : données et modèles, trop lourds pour Git
+ft_data/
+ft_out/
+mlflow.db
