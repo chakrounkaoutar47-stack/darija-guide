@@ -166,13 +166,14 @@ def train(args):
     except ImportError:
         report_to = []
     ckpt = out / "checkpoints-traduction"
+    # 4 exemples à la fois, corrigés tous les 32 : au-delà, la mémoire du T4 (15 Go) déborde
     trainer = Trainer(
         model=model, train_dataset=data, eval_dataset=valid,
         data_collator=DataCollatorForSeq2Seq(tok, padding=True, pad_to_multiple_of=8),
         args=TrainingArguments(
             output_dir=str(ckpt), num_train_epochs=args.epochs, max_steps=args.max_steps, learning_rate=2e-4,
-            per_device_train_batch_size=args.batch, per_device_eval_batch_size=args.batch,
-            gradient_accumulation_steps=2, warmup_steps=min(50, max(1, args.max_steps // 10)) if args.max_steps > 0 else 50,
+            per_device_train_batch_size=4, per_device_eval_batch_size=4,
+            gradient_accumulation_steps=8, warmup_steps=min(50, max(1, args.max_steps // 10)) if args.max_steps > 0 else 50,
             lr_scheduler_type="cosine",
             fp16=torch.cuda.is_available(), logging_steps=25, eval_strategy="steps", eval_steps=250,
             save_steps=250, save_total_limit=1, report_to=report_to, run_name="lora-darija", seed=42))
